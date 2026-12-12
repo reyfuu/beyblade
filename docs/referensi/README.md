@@ -1,0 +1,20 @@
+# Referensi visual Bey
+Foto produk dari web untuk studi bentuk dan warna. Varian dapat berbeda dari anime. Foto tidak dimuat oleh game.
+
+- [galaxy-pegasis](galaxy-pegasis.jpg) · [Sumber](<https://beybladevendor.com/cdn/shop/products/20220903_175742_HDR_2.jpg?v=1662300752>)
+- [big-bang-pegasis](big-bang-pegasis.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250823_101633.webp?v=1756177173&width=1445>)
+- [meteo-ldrago](meteo-ldrago.jpg) · [Sumber](<https://i0.wp.com/vignette.wikia.nocookie.net/beyblade/images/9/99/Meteo_L%27drago.jpg/revision/latest/scale-to-width-down/2000?cb=20120115080655>)
+- [ldrago-destructor](ldrago-destructor.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250823_101653.webp?v=1756177030&width=1445>)
+- [blitz-striker](blitz-striker.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250823_102330.webp?v=1760005289&width=1946>)
+- [fang-leone](fang-leone.jpg) · [Sumber](<https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/orIAAOSwKo5ncgvc/%24_57.JPG?set_id=880000500F>)
+- [gravity-destroyer](gravity-destroyer.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250428_162612.webp?v=1746629290>)
+- [variares](variares.jpg) · [Sumber](<https://i.ebayimg.com/images/g/mIgAAeSwC9tn2LFB/s-l1600.jpg>)
+- [basalt-horogium](basalt-horogium.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250428_162913.webp?v=1746793067&width=416>)
+- [phantom-orion](phantom-orion.jpg) · [Sumber](<https://i.ebayimg.com/images/g/P3cAAeSw2mBpxwcj/s-l1200.jpg>)
+- [flame-byxis](flame-byxis.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250105_094622.webp?v=1736091768>)
+- [scythe-kronos](scythe-kronos.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20260218_215813.webp?v=1771500305&width=416>)
+- [hell-kerbecs](hell-kerbecs.jpg) · [Sumber](<https://i.ebayimg.com/images/g/8AoAAOSwt9FoP68F/s-l400.jpg>)
+- [diablo-nemesis](diablo-nemesis.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250823_101818.webp?v=1756609044&width=416>)
+- [death-quetzalcoatl](death-quetzalcoatl.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20260111_114227.webp?v=1768298167>)
+- [ray-unicorno](ray-unicorno.jpg) · [Sumber](<https://beybladeartshop.com/cdn/shop/files/20250823_100944.webp?v=1756102194&width=1946>)
+- [fusion-hades](fusion-hades.jpg) · [Sumber](<https://beybladevendor.com/cdn/shop/products/20220919_181909_HDR_2.jpg?v=1663580740>)

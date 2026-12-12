@@ -1,0 +1,11 @@
+# Potret Blader orisinal
+
+Atlas dibuat dengan alat imagegen bawaan dan dipisahkan menjadi potret di `public/images/bladers/original/`. Potret ini adalah ilustrasi orisinal untuk profil yang belum memiliki gambar lokal.
+
+Square sprite atlas for an original anime sports game. Exactly 9 columns by 9 rows of equal square cells, a strict edge-to-edge 9x9 regular grid of 81 different ORIGINAL illustrated human competitor headshot portraits. No gaps or margins. Each face centered, chin and hair within its square, close up face fills most of the tile, a little jersey collar. Early 2010s Japanese tournament anime TV screenshot, bold ink linework and crisp cel shading, intense expressive faces, strong angular shadows. A different flat saturated gradient background per tile. First row nine distinct female athletes. All remaining eight rows male athletes, wide variety of personalities, ages from teens to older coaches, builds, skin tones, faces, hair colors and hairstyles, some with headbands or glasses or hats. All unique original designs unrelated to any existing character. No objects, no text, no labels, no numbers, no logos, no frames. Keep the regular grid and exactly nine columns and nine rows.
+
+## Penambahan roster lintas seri
+
+Delapan potret pertama dari atlas kedua dipakai untuk Blader baru.
+
+A strictly square 3 columns by 3 rows character portrait atlas, 9 original male anime sports competitors, nine equal square cells and no gaps, no margin, no text. Each cell is a close up strongly expressive front view of a different boy or man against his own bright contrasting gradient backdrop. 2010 Japanese sports tournament anime still, cel-shaded, crisp inky lines, vibrant. First row three teenage male friends: curly black haircut with freckles, smiling teen with copper hair and headband, blue haired teen with glasses. Second row: young athlete with blond buzzcut, young athlete with tied brown hair, competitive older adventurer with long dark plum hair and gold ear cuff. Third row: two rival adult sports commentators wearing different headset microphones one silver hair one with orange hair and shades; then a male athlete with a black athletic helmet. Original invented faces unrelated to existing characters. No words, letters, labels, numbers, props, borders. Exactly three rows and three columns.

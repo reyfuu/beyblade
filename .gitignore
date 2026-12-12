@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+release/
+.vercel/
+.env*
+.aws/
+*.tsbuildinfo
+docs/archive/

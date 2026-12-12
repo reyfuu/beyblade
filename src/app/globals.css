@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070b14;
+  --foreground: #f8fafc;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  user-select: none;
+}
+
+.rip-stage {
+  position: relative;
+  height: 218px;
+  border: 1px solid #254361;
+  border-radius: 18px;
+  overflow: hidden;
+  background: repeating-linear-gradient(-55deg, transparent 0 18px, #68dfff0a 18px 20px),
+              radial-gradient(ellipse at 18% 48%, #144b78, #040b1d 75%);
+}
+.rip-case, .rip-spindle {
+  position: absolute;
+  left: 3%;
+  top: 49%;
+  width: 23%;
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+}
+.rip-case {
+  background: linear-gradient(140deg, #acf5ff, #317ddf 35%, #112760 36% 70%, #489afa);
+  clip-path: polygon(0 18%, 22% 0, 76% 0, 100% 25%, 100% 75%, 76% 100%, 22% 100%, 0 82%);
+}
+.rip-hub {
+  width: 85%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px dashed #ffca55;
+  box-shadow: 0 0 0 4px #08172f;
+  transition: transform 90ms linear;
+}
+.rip-rack {
+  position: absolute;
+  top: -8px;
+  margin-left: -14%;
+  padding-right: 14%;
+  box-sizing: content-box;
+  height: 16px;
+  background: repeating-linear-gradient(90deg, #ffca51 0 6px, #9c4206 6px 9px);
+  border-block: 3px solid #fe9b21;
+  box-shadow: 0 0 18px #ff992454;
+}
+.rip-grip {
+  position: absolute;
+  transform: translate(-50%,-50%);
+  width: clamp(40px, 10vw, 54px);
+  height: 78px;
+  border-radius: 12px 23px 23px 12px;
+  border: 11px solid #ea3941;
+  box-shadow: inset 2px 2px 0 #84112a, 0 0 0 2px #ffb3a6, 0 6px 0 2px #7d1532;
+  touch-action: none;
+  cursor: grab;
+  z-index: 1;
+}
+.rip-grip:active { cursor: grabbing; filter: brightness(1.3); }
+.rip-count { animation: rip-count .3s ease-out; }
+.rip-fire .rip-hub img { animation: rip-spin .14s linear infinite; }
+.rip-armed .rip-rack { transition: width .3s ease-out; }
+.rip-armed .rip-grip { transition: left .3s ease-out; }
+.rip-armed .rip-hub { transition: transform .45s ease-out; }
+.rip-fire .rip-case { filter: brightness(.6); }
+.rip-fire .rip-spindle { animation: rip-flight .48s ease-in forwards; }
+.rip-fire .rip-grip, .rip-fire .rip-rack { animation: rip-exit .24s ease-in forwards; }
+@keyframes rip-count { from { transform: scale(1.7); opacity: .3; } }
+@keyframes rip-spin { to { transform: rotate(360deg); } }
+@keyframes rip-flight {
+  35% { transform: translate(20%,-58%) scale(1.28); filter: brightness(1.6); }
+  to { transform: translate(180%,110%) scale(.38); opacity: 0; }
+}
+@keyframes rip-exit { to { translate: 100vw 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .rip-stage *, .rip-count { animation: none !important; transition: none !important; }
+}
