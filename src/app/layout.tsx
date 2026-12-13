@@ -4,6 +4,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Beyblade: Metal Fight — 3D Battle Arena",
   description: "3D Browser Beyblade Battle Game featuring 16-Bey Tournament, PvP, and PvC from Metal Fusion through Shogun Steel",
+  openGraph: {
+    title: "Beyblade: Metal Fight — 3D Battle Arena",
+    description: "3D Browser Beyblade Battle Game featuring 16-Bey Tournament, PvP, and PvC from Metal Fusion through Shogun Steel",
+    images: ["/logo.png"],
+  },
 };
 
 export default function RootLayout({

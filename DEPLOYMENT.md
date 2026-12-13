@@ -12,4 +12,4 @@ Ekstrak paket statis ke root situs. Pastikan `index.html`, direktori `_next/`, d
 
 ## Potret
 
-Potret bawaan ada di `public/images/bladers/`. Untuk menambahkan foto yang kamu miliki, simpan nama lengkap Blader dalam huruf kecil dengan tanda hubung, misalnya `kenta-yumiya.webp`. Dukungan format mencakup JPG, JPEG, PNG dan WebP. Jalankan ulang build untuk menyertakan berkas baru. Tanpa foto, kartu memakai inisial. Fitur Ganti potret hanya menyimpan gambar di browser pemain.
+Potret bawaan ada di `public/images/bladers/`. Untuk menambahkan foto yang kamu miliki, simpan nama lengkap Blader dalam huruf kecil dengan tanda hubung, misalnya `kenta-yumiya.webp`. Dukungan format mencakup JPG, JPEG, PNG dan WebP. Jalankan ulang build untuk menyertakan berkas baru. Tanpa potret, kartu menampilkan Bey milik pemain. Inisial muncul jika gambar Bey juga gagal dimuat. Fitur Ganti potret hanya menyimpan gambar di browser pemain.

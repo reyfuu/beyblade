@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { ArrowLeft, Swords, Shield, Zap, Scale } from 'lucide-react';
 import { BEYBLADES, BeybladeData, BeyType, BeySeries, appearsIn } from '@/data/beyblades';
 import { useGameStore } from '@/store/gameStore';
-import { PortraitPicker } from './PortraitPicker';
+import { PortraitImport, PortraitPicker } from './PortraitPicker';
 import { BladerAvatar } from './BladerAvatar';
 import { BeyPreview3D } from '../arena/BeyPreview3D';
 
@@ -145,6 +145,8 @@ export const BeySelect: React.FC = () => {
               )
             )}
           </div>
+
+          <PortraitImport />
 
           {/* Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 overflow-y-auto max-h-[65vh] pr-1">

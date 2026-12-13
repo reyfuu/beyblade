@@ -18,6 +18,15 @@ export const MainMenu: React.FC = () => {
     <div className="min-h-screen flex flex-col items-center justify-center p-6 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-950/60 via-[#070b14] to-[#04060c]">
       <div className="max-w-4xl w-full text-center space-y-8">
         <div className="space-y-3">
+          <div className="flex justify-center mb-2">
+            <img
+              src="/logo.png"
+              alt="Logo Beyblade 3D Battle Arena"
+              width={88}
+              height={88}
+              className="w-20 h-20 md:w-22 md:h-22 rounded-2xl border border-sky-400/40 shadow-xl shadow-blue-500/20"
+            />
+          </div>
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/30 text-blue-300 text-xs font-semibold tracking-widest uppercase">
             <Sparkles className="w-3.5 h-3.5" />
             Metal Fight Beyblade · Metal Saga
